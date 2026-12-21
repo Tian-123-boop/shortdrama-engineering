@@ -1,0 +1,16 @@
+{
+  "name": "shortdrama-engineering",
+  "owner": {
+    "name": "drama-engineering"
+  },
+  "plugins": [
+    {
+      "name": "drama-pipeline",
+      "source": "./plugins/drama-pipeline",
+      "description": "Vertical short-drama script engineering crew: writer, independent verifier, blind judge and prescription fixer in a QA-gated loop (validated on a 20-logline regression, 20/20 pass). Also ships a collaboration mode that audits scripts written in any editor (Fountain import/export included).",
+      "version": "1.1.0",
+      "author": "drama-engineering",
+      "keywords": ["screenplay", "short-drama", "vertical-drama", "script-qa", "writing"]
+    }
+  ]
+}

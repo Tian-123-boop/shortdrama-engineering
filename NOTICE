@@ -1,0 +1,32 @@
+NOTICE
+======
+
+本仓库（shortdrama-engineering）中的技能、协议、脚本与提示词模板
+以 MIT 许可证（见 LICENSE）发布。
+
+以下内容不在 MIT 许可范围内，版权归原作者、译者与出版社所有：
+
+1. 方法论引用
+   各技能（character-crafting / story-craft / hero-journey-screenplay /
+   screenwriting-tools / film-pack-router）中的能力卡、术语词典与参考文件
+   蒸馏自下列公开出版书籍，文中引用均为研究性短摘录（≤150 字）并标注出处：
+   - 琳达·西格《创造难忘的人物》
+   - 罗伯特·麦基《故事》
+   - 克里斯托弗·沃格勒《作家之旅》
+   - 约翰·特鲁比《故事写作大师班》（The Anatomy of Story）
+   - 威廉·尹迪克《编剧心理学》
+   - 吉莉安·迪尔茨 & 罗伯特·迪尔茨《英雄之旅——自我发现的旅程》
+   - 《微短剧写作》（创意写作书系）
+   学术文献引用（Hoffner 1996 / Hoffner & Buchanan 2005 / Giles 2002 /
+   DramaFlow / DramaDirector 等）同样仅为研究性摘录，版权归原出版方。
+
+2. Pattern Bank 语料库（不随本仓库分发）
+   本仓库的流水线可外接一个 Pattern Bank 语料库（Logic Atoms + BeatCard，
+   蒸馏自真实短剧剧本）。该语料库包含版权源文本的衍生分析，不随本仓库
+   分发，亦不得通过本仓库的发行渠道传播。使用者如需语料库，请自行从
+   合法获得的剧本素材蒸馏（仓库内 drama-pipeline 技能的
+   references/corpus-expansion.md 提供了完整的自建流程）。
+
+3. AI 生成内容声明
+   本仓库的技能文件与协议文本由 AI 辅助整理生成，人工审核后发布。
+   使用本流水线产出的剧本为 AI 辅助创作结果，公开发布前请人工审核。

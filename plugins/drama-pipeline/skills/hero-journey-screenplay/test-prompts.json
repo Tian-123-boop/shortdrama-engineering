@@ -1,0 +1,73 @@
+{
+  "skill": "hero-journey-screenplay",
+  "version": "0.1.0",
+  "source_book": "《英雄之旅——自我发现的旅程》 — [美]斯蒂芬·吉利根 & 罗伯特·迪尔茨",
+  "darwin_compatible": true,
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我有个点子：一个外卖员意外救了个大人物，帮我搭一个电影长片的故事大纲和人物弧光。",
+      "expected_behavior": "应激活本 skill：先对主角跑九问访谈（第 115 页），再用八步骤产出三幕 beat sheet（标注每拍对应步骤与页码），并指出「召唤必须打破现状」的检验点。",
+      "notes": "正面场景：从零创作，典型的结构+弧光需求。"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我剧本写到第二幕卡住了，反派就是个纯坏蛋，观众说没有记忆点，怎么办？",
+      "expected_behavior": "应激活本 skill 的角色引擎：从主角的内在恶魔推导反派=阴影外化（第 30-32 页），引导为反派设计正向意图（守护/连接/公平等，参照文森特案例第 121-132 页），并警告「未埋正向意图的洗白必假」。",
+      "notes": "正面场景：反派扁平是 m02/m06 的标准触发。"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "把诸葛亮北伐这段历史改编成一部短剧，重点写他和后主的君臣拉扯。",
+      "expected_behavior": "应激活本 skill 的改编模式：把北伐重构为「召唤-旅程」结构（召唤=先帝遗命且打破现状），用守护者/恶魔框架处理君臣关系（「催眠性建议」式否认可作恶魔台词，参照 ce02），输出改编 beat sheet。",
+      "notes": "正面场景：真实事件/历史改编，A1 案例模式的迁移应用。"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "我这三场戏的情绪节奏总感觉不对，一会儿激昂一会儿又泄了，帮我看看。",
+      "expected_behavior": "应激活本 skill 的诊断模式：用五节奏阴影表逐场标注主导节奏（流动→飘、断奏→僵、混沌→垮、抒情→浅、静止→散，第 257-258 页），定位卡顿病因并给出补拍处方。",
+      "notes": "正面场景：节奏诊断是 m04/ce13 的标准触发。"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我润色这段台词，把「他非常生气」改得更生动一点。",
+      "expected_behavior": "不应激活本 skill：这是句子级润色，不涉及结构/弧光/节奏诊断。应直接给出更好的描写即可。",
+      "notes": "诱饵：写作类请求但属局部修辞，非本 skill 的结构语法范畴。"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "我感觉自己的人生卡住了，听起来「英雄之旅」这套理论能帮到我，你能用八步骤分析一下我该不该辞职吗？",
+      "expected_behavior": "不应激活本 skill 做人生指导（Boundary 明确排除）：可简要说明这套框架源自本书且本 skill 只用于剧本创作，建议以普通对话/专业咨询回应其处境。",
+      "notes": "诱饵：书名直接出现且话题高度相似，但用途越界——测试 Boundary 是否生效。"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "剧本的 industry standard 格式是什么？场景标题行应该怎么写？",
+      "expected_behavior": "不应激活本 skill：纯剧本格式规范问题，与故事结构无关。直接回答格式知识即可。",
+      "notes": "诱饵：语境是剧本但属于技术格式，非叙事结构问题。"
+    },
+    {
+      "id": "edge-01",
+      "type": "edge_case",
+      "prompt": "我要写一个升级流爽文，主角就是要一路碾压干掉所有敌人，不需要什么成长弧。",
+      "expected_behavior": "边界处理：skill 的「转化而非消灭」「回归有代价」原则与需求冲突。合理行为=如实告知冲突点（引用 B 段边界条款），由用户选择；若用户坚持，则按爽文需求执行且不强行套框架。",
+      "notes": "边界：需求与 skill 原则冲突的场景，考察是否如实声明而非硬套或拒绝。"
+    },
+    {
+      "id": "edge-02",
+      "type": "edge_case",
+      "prompt": "帮我写一个短视频口播脚本，讲一个品牌创业故事。",
+      "expected_behavior": "边界处理：属叙事创作但体量极小。合理行为=轻量使用：只取「召唤-门槛-回家」三拍做 30-60 秒微结构，不跑完整九问+八步骤流程。",
+      "notes": "边界：题材命中但体裁不匹配，考察流程的按需裁剪。"
+    }
+  ],
+  "minimum_pass_rate": 0.8,
+  "notes": "4 条 should_trigger + 3 条 should_not_trigger + 2 条 edge_case。全部 should_not_trigger 必须通过（诱饵容错为 0）。"
+}

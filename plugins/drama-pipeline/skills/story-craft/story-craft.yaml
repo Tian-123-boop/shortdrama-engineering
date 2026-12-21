@@ -1,0 +1,46 @@
+# story-craft — Skill 元数据
+# 与同目录 SKILL.md 的 YAML frontmatter 保持一致，导出为独立 YAML 便于工具读取。
+# 2026-11-14 接入分支 O（全链路工单）后重新同步。
+
+name: story-craft
+
+description: |
+  |
+  把模糊念头变成**结构立得住、能交到分镜环节的剧本**：一句话故事线、类型判定、节拍表/三幕骨架、索引卡提纲、场景价值转折、人物弧光、危机与高潮、完稿自检；也支持竖屏短剧的集数划分、单集微结构与付费卡点。
+  适用：写电影剧本（商业/作者向按路由选方法论）、结构诊断、二幕中段卡壳、场景不好看、小说或事件改编。
+  不适用：分镜（→shot-script-generator）、构图色彩透视（→word-to-image-storyboard）、轴线连续性（→film-language-grammar）、剪辑节奏（→blink-editing-advisor）；用户点名英雄之旅/坎贝尔、要把事件重构为召唤-旅程、反派=主角阴影外化、导师=守护者、五节奏节奏诊断等神话结构侧需求（→ hero-journey-screenplay）。
+  trigger：写剧本/screenplay、故事结构、三幕、情节点、节拍表/beat sheet、救猫咪、logline、类型判定、索引卡、中点、一无所有、人物弧光、主控思想、激励事件、鸿沟/gap、场景价值转折、危机/高潮、二幕写不动、短剧/竖屏短剧/小程序剧、集数划分、单集钩子、付费卡点、黄金3秒。
+
+source_book: |
+  三书合参——①《故事》麦基（原理层）②《电影剧本写作基础》菲尔德（骨架层）③《救猫咪》斯奈德（操作层）
+
+source_chapter: |
+  麦基 1–4/6–8/10/12–13；菲尔德 1–13；斯奈德 导论＋1–7（细目见 references/审计与溯源.md）
+
+short_drama_note: |
+  K 分支（短剧）不属三书覆盖（麦基不提供剧集结构，菲尔德/斯奈德按 90–120 分钟长片设计）；其数字一律标「合成·行业惯例」，不得写三书页码，实证见 references/短剧系列创作参考.md。
+
+related_skills_notes: |
+  本 skill 是生产链最上游；完整交接链与闸门见 §6.5 分支 O 与 references/工单模板.md。
+
+tags:/n  - 编剧
+  - 剧本
+  - 故事结构
+  - 三幕
+  - 节拍表
+  - 人物
+  - 场景
+  - 麦基
+  - 菲尔德
+  - 救猫咪
+  - 短剧
+  - 竖屏短剧
+  - 集数划分
+  - 单集钩子
+  - 付费卡点
+
+related_skills:/n  - blocking-staging
+  - shot-script-generator
+  - word-to-image-storyboard
+  - film-language-grammar
+  - blink-editing-advisor

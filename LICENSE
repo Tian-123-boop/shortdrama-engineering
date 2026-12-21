@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 drama-engineering
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+附注（NOTICE）：本仓库中的技能文件系对下列已出版著作方法论与出版剧本案例的工程化蒸馏，
+其中引用的书名、案例与少量原文引文版权归原作者、译者和出版社所有，不在 MIT 许可范围内：
+
+- 诺亚·卢克曼《英雄之旅——自我发现的旅程》（hero-journey-screenplay 技能源）
+- 罗伯特·麦基《故事》《对白》（story-craft / screenwriting-tools 技能源）
+- 其他剧作方法书与案例（character-crafting / screenwriting-tools 参考卡）
+
+Pattern Bank 语料库（30 部竖屏短剧的蒸馏产物）不随本仓库分发；
+蒸馏源文本版权归属原作者，使用方须自行确保来源合法。

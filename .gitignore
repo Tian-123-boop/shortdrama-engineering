@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+# 运行产物
+runs/
+*.log
+# 系统
+Thumbs.db
+.DS_Store

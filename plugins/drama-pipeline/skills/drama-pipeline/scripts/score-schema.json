@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "drama-pipeline judge score",
+  "type": "object",
+  "required": ["run_id", "dimensions", "hard_flaws", "weighted_total_v2", "verdict"],
+  "properties": {
+    "run_id": { "type": "string" },
+    "dimensions": {
+      "type": "object",
+      "required": ["d1_structure", "d2_arc", "d3_opposition", "d4_opening", "d5_hook", "d6_reversal", "d7_dialogue", "d8_theme", "d9_shootability"],
+      "additionalProperties": false,
+      "properties": {
+        "d1_structure":    { "type": "number", "minimum": 2, "maximum": 9 },
+        "d2_arc":          { "type": "number", "minimum": 2, "maximum": 9 },
+        "d3_opposition":   { "type": "number", "minimum": 2, "maximum": 9 },
+        "d4_opening":      { "type": "number", "minimum": 2, "maximum": 9 },
+        "d5_hook":         { "type": "number", "minimum": 2, "maximum": 9 },
+        "d6_reversal":     { "type": "number", "minimum": 2, "maximum": 9 },
+        "d7_dialogue":     { "type": "number", "minimum": 2, "maximum": 9 },
+        "d8_theme":        { "type": "number", "minimum": 2, "maximum": 9 },
+        "d9_shootability": { "type": "number", "minimum": 2, "maximum": 9 }
+      }
+    },
+    "hard_flaws": { "type": "integer", "minimum": 0 },
+    "weighted_total_v2": {
+      "type": "number",
+      "description": "主表权重加权总分（硬伤前）减硬伤扣分后的最终分",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "verdict": { "enum": ["pass", "revise", "rewrite"] },
+    "top_issues": { "type": "array", "items": { "type": "string" }, "maxItems": 3 },
+    "track_hint": {
+      "type": "string",
+      "enum": ["depth", "industrial", "mixed", "unknown"],
+      "description": "裁判盲评不选轨；编排器按意图标签回填后用 rubric v2.1 §2.3 计算工业向子量表分"
+    },
+    "weighted_total_industrial": {
+      "type": ["number", "null"],
+      "description": "编排器回填：工业向权重（D4/D5/D6/D1 各 15%，D7/D9 各 10%，D2 10%，D3/D8 各 5%）加权总分"
+    }
+  }
+}

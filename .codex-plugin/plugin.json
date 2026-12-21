@@ -1,0 +1,5 @@
+{
+  "name": "drama-pipeline",
+  "version": "1.1.0",
+  "description": "Vertical short-drama script engineering crew with QA-gated pipeline (writer / verifier / judge / fixer + collaboration mode). Shares the same skills/ directory as the Claude Code plugin."
+}

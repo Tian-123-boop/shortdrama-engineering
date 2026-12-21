@@ -1,0 +1,14 @@
+{
+  "name": "drama-pipeline",
+  "version": "1.2.0",
+  "description": "Vertical short-drama script engineering crew with QA-gated pipeline: writer -> independent verifier -> blind judge -> prescription fixer, plus a collaboration mode for scripts written in any editor.",
+  "author": {
+    "name": "drama-engineering"
+  },
+  "keywords": [
+    "screenplay",
+    "short-drama",
+    "script-qa",
+    "writing"
+  ]
+}
